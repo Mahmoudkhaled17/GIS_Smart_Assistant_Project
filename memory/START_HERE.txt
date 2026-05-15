@@ -1,0 +1,9 @@
+=== 🧠 GEMINI CLI MEMORY HUB ===
+Welcome, Mahmoud!
+
+To resume a specific task:
+1. Tell me: "Check your Master_Index in 'Gemini_CLI_Memory' on the desktop."
+2. Specify which session folder you want me to read.
+
+I will then have full context of that specific project.
+====================================
